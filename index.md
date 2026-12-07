@@ -52,6 +52,8 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 כאב ומנוחה לאורך היום. האפליקציה **אינה** מכשיר רפואי, אינה מספקת אבחון, ייעוץ רפואי או טיפול
 מרחוק, ואינה מחליפה איש/אשת מקצוע.
 
+> &rlm;**Android בלבד:** לצערנו אין כרגע תמיכה באייפון (iOS). האפליקציה זמינה לטלפונים ולטאבלטים עם Android בלבד.
+
 ## <a id="he-2"></a>&rlm;2. אילו נתונים האפליקציה מטפלת בהם
 
 ### &rlm;2.1 נתונים שאת/ה מזין/ה
@@ -97,6 +99,8 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 - &rlm;**כמה טלפונים:** טלפונים שמחוברים לאותו חשבון Google מסונכרנים דרך התיקייה. אם אותו נתון שונה
   ביותר מטלפון אחד, השינוי האחרון הוא הקובע.
 - &rlm;**שרתי המפתחת:** אין כאלה. שום נתון לא נשלח אלינו.
+
+&rlm;**למה Google Drive?** השמירה בתיקייה ב-Google Drive שלך, במקום בשרת שלנו, היא מה שמאפשר להציע את האפליקציה בחינם לגמרי ובלי פרסומות — אין שרת שצריך לממן — ונותנת לך שליטה מלאה על הנתונים שלך: הם בחשבון שלך, ורק את/ה מחליט/ה מה לעשות בהם.
 
 > &rlm;**חשוב:** התיקייה ב-Drive היא חלק מהנתונים שלך. מחיקה או ריקון של התיקייה מוחקים לצמיתות את
 > ההיסטוריה הישנה מ-90 יום.
@@ -267,6 +271,8 @@ Back2Life is a personal tool for tracking rehabilitation exercises already assig
 therapist, along with symptoms, pain and rest during the day. It is **not** a medical device, does
 not provide diagnosis, medical advice or telehealth, and does not replace a professional.
 
+> **Android only:** unfortunately there is no iPhone (iOS) version at the moment. The app is available for Android phones and tablets only.
+
 ## <a id="en-2"></a>2. Data the app handles
 
 ### 2.1 Data you enter
@@ -313,6 +319,8 @@ devices. The app contains no third-party advertising, analytics or crash-reporti
 - **More than one phone:** phones signed in to the same Google account sync through this folder.
   If the same data is changed on more than one phone, the last change wins.
 - **Developer servers:** there are none. No data is ever sent to us.
+
+**Why Google Drive?** Keeping your data in a folder in your own Google Drive, instead of on a server of ours, is what lets us offer the app completely free and without ads — there is no server to pay for — and it gives you full control of your data: it lives in your account, and only you decide what happens to it.
 
 > **Important:** the Drive folder is part of your data. Deleting or emptying it permanently deletes
 > your history older than 90 days.
