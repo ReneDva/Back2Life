@@ -14,9 +14,9 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 # &rlm;מדיניות פרטיות — Back2Life
 
 &rlm;**בתוקף מתאריך:** 29.09.2026
-**עדכון אחרון:** 29.09.2026
+**עדכון אחרון:** 07.12.2026
 
-> &rlm;**סטטוס נכון ל-29.09.2026:** ההתחברות עם Google והשמירה ב-Google Drive המתוארות במדיניות זו
+> &rlm;**סטטוס נכון ל-07.12.2026:** ההתחברות עם Google והשמירה ב-Google Drive המתוארות במדיניות זו
 > עדיין אינן פעילות בגרסה המופצת של האפליקציה. עד להפעלתן כל הנתונים נשמרים במכשיר בלבד, ושום
 > נתון שהזנת אינו יוצא ממנו, אלא אם ייצאת או שיתפת אותו בעצמך (סעיף 5). עם הפעלתן נעדכן את תאריך
 > "עדכון אחרון" בעמוד זה.
@@ -27,8 +27,8 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 
 &rlm;**בקצרה:** הנתונים שלך נשמרים במכשיר שלך, ולאחר הפעלת רכיב Google — גם בתיקייה בחשבון
 ה-Google Drive **שלך**. התחברות עם Google תהיה חובה לשימוש באפליקציה, והסנכרון לתיקייה יתחיל
-אוטומטית לאחר ההתחברות. אין לנו שרת, ואנחנו לא רואים, אוספים, מוכרים או משתפים את הנתונים שלך.
-אין פרסומות ואין כלי מעקב או אנליטיקה.
+אוטומטית לאחר ההתחברות. אין לנו שרת: הנתונים שלך לעולם אינם מגיעים אלינו, ואנחנו לא רואים, מוכרים
+או משתפים אותם. אין פרסומות ואין כלי מעקב או אנליטיקה. (על האופן שבו Google Play מציגה זאת — סעיף 5.1.)
 
 &rlm;**תוכן עניינים**
 
@@ -136,6 +136,13 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 - &rlm;**שמירת גרף כתמונה:** התמונה נשמרת בגלריה של המכשיר שלך.
 - &rlm;**ייבוא מקובץ Excel:** האפליקציה קוראת רק את הקובץ שבחרת.
 
+### &rlm;5.1 איך זה מוצג בדף האפליקציה ב-Google Play
+&rlm;Google Play מגדירה כל נתון שיוצא מהמכשיר כנתון ש"נאסף", גם כשהוא נשמר רק בחשבון ה-Google Drive
+**שלך** ואף פעם לא מגיע אלינו. לכן, מרגע שההתחברות פעילה, בקטע "אבטחת נתונים" בדף האפליקציה מופיעים
+**מידע בריאותי** (כאב ותסמינים), **מידע כושר** (תרגילים וביצועים) ו**תוכן שיצרת** (הערות ומשימות)
+כנתונים שנאספים לצורך פעולת האפליקציה. הם אינם משותפים עם אף צד שלישי, הם מוצפנים בהעברה, וניתן
+למחוק אותם (סעיף 9). השם, כתובת האימייל ומזהה החשבון נשמרים במכשיר בלבד ואינם יוצאים ממנו.
+
 ## <a id="he-6"></a>&rlm;6. תקשורת ברשת
 
 &rlm;האפליקציה פונה לרשת רק לצורך:
@@ -220,9 +227,9 @@ Google שלך יכול לפתוח אותם. מומלץ להגן על המכשי�
 # Privacy Policy — Back2Life
 
 **Effective date:** 29.09.2026
-**Last updated:** 29.09.2026
+**Last updated:** 07.12.2026
 
-> **Status as of 29.09.2026:** the Google sign-in and Google Drive storage described in this policy
+> **Status as of 07.12.2026:** the Google sign-in and Google Drive storage described in this policy
 > are not yet active in the distributed version of the app. Until they are, all data is stored on
 > the device only, and no data you entered leaves it unless you export or share it yourself
 > (section 5). When they are activated, we will update the "Last updated" date on this page.
@@ -234,8 +241,9 @@ same meaning.
 
 **In short:** your data is stored on your device and, once the Google component is active, also in
 a folder in **your own** Google Drive. Signing in with Google will be required to use the app, and
-syncing to that folder will start automatically after you sign in. We run no server, and we do not
-see, collect, sell or share your data. There are no ads and no tracking or analytics.
+syncing to that folder will start automatically after you sign in. We run no server: your data never
+reaches us, and we do not see, sell or share it. There are no ads and no tracking or analytics. (For
+how Google Play describes this, see section 5.1.)
 
 **Contents**
 
@@ -347,6 +355,14 @@ Data leaves the app only when you act:
   app or service you picked applies to it.
 - **Save a chart as an image:** the image is saved to your device's photo gallery.
 - **Import from Excel:** the app reads only the file you select.
+
+### 5.1 How this appears on Google Play
+Google Play counts any data that leaves the device as "collected", even when it is stored only in
+**your own** Google Drive and never reaches us. So, once sign-in is active, the Data safety section
+of the app's store listing lists **health info** (pain and symptoms), **fitness info** (exercises and
+completion) and **user-generated content** (notes and tasks) as collected for app functionality.
+They are not shared with any third party, they are encrypted in transit, and you can delete them
+(section 9). Your name, email address and account ID stay on the device and never leave it.
 
 ## <a id="en-6"></a>6. Network use
 
