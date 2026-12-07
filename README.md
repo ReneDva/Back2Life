@@ -9,11 +9,12 @@
 <div dir="rtl" markdown="1">
 
 &rlm;**Back2Life** היא אפליקציית Android אישית למעקב אחר תרגילי שיקום שנקבעו על ידי המטפל/ת, וכן אחר
-כאב, תסמינים ומנוחה לאורך היום.
+כאב, תסמינים ומנוחה לאורך היום. לצערנו אין כרגע גרסה לאייפון (iOS) — האפליקציה זמינה ל-Android בלבד.
 
-&rlm;הריפו הזה מארח את **מדיניות הפרטיות** של האפליקציה, כעמוד ציבורי שמוצג בחנות Google Play&rlm;.
+&rlm;הריפו הזה מארח את **מדיניות הפרטיות** ואת **מדריך המשתמש** של האפליקציה, כעמודים ציבוריים שמקושרים מחנות Google Play&rlm;.
 קוד האפליקציה עצמו אינו נמצא כאן.
 
+- &rlm;📖 **מדריך משתמש:** [https://renedva.github.io/Back2Life/user-guide&lrm;](https://renedva.github.io/Back2Life/user-guide)
 - &rlm;📄 **מדיניות הפרטיות:** [https://renedva.github.io/Back2Life/&lrm;](https://renedva.github.io/Back2Life/)
 - &rlm;📱 **Google Play:** [יתווסף עם הפרסום]
 - &rlm;🗑️ **מחיקת חשבון:** [https://renedva.github.io/Back2Life/delete-account&lrm;](https://renedva.github.io/Back2Life/delete-account)
@@ -33,11 +34,13 @@
 <a id="english"></a>
 
 **Back2Life** is a personal Android app for tracking rehabilitation exercises assigned by your own
-therapist, along with pain, symptoms and rest during the day.
+therapist, along with pain, symptoms and rest during the day. Unfortunately there is no iPhone (iOS)
+version at the moment — the app is available for Android only.
 
-This repository hosts the app's **Privacy Policy** as a public page linked from its Google Play
-listing. The app's source code is not published here.
+This repository hosts the app's **Privacy Policy** and **User guide** as public pages linked from its
+Google Play listing. The app's source code is not published here.
 
+- 📖 **User guide:** [https://renedva.github.io/Back2Life/user-guide](https://renedva.github.io/Back2Life/user-guide#english)
 - 📄 **Privacy Policy:** [Back2Life-Privacy Policy](https://github.com/ReneDva/Back2Life/blob/main/index.md#english)
 - 📱 **Google Play:** [added on release]
 - 🗑️ **Delete account:** [https://renedva.github.io/Back2Life/delete-account](https://renedva.github.io/Back2Life/delete-account#english)
