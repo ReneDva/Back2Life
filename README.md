@@ -22,7 +22,7 @@
 
 ### &rlm;עיקרי המדיניות
 - &rlm;נדרשת התחברות עם חשבון Google, והנתונים מסונכרנים אוטומטית לתיקייה גלויה בחשבון ה-Google Drive
-  **שלך** (עדיין לא פעיל בגרסה המופצת).
+  **שלך**.
 - &rlm;הנתונים נשמרים **במכשיר שלך** ובתיקייה זו, עם הרשאה מוגבלת בלבד (`drive.file`&rlm;).
 - &rlm;אין שרת, אין פרסומות, אין אנליטיקה, אין שיתוף נתונים עם צד שלישי.
 - &rlm;מחיקה מלאה של כל הנתונים, בכל עת — ראו [מחיקת חשבון](https://renedva.github.io/Back2Life/delete-account)&rlm;.
@@ -48,7 +48,7 @@ Google Play listing. The app's source code is not published here.
 
 ### Policy highlights
 - Signing in with a Google account is required, and your data is synced automatically to a visible
-  folder in **your own** Google Drive (not active yet in the distributed version).
+  folder in **your own** Google Drive.
 - Your data is stored **on your device** and in that folder, using only the limited `drive.file`
   scope.
 - No server, no ads, no analytics, no data sharing with third parties.

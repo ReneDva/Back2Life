@@ -1,6 +1,6 @@
 ---
 title: Back2Life – Privacy Policy / מדיניות פרטיות
-description: Privacy policy for Back2Life, a personal Android app for tracking rehab exercises, pain and rest. Data is stored on your device and, once the Google component is active, in a folder in your own Google Drive.
+description: Privacy policy for Back2Life, a personal Android app for tracking rehab exercises, pain and rest. Data is stored on your device and in a folder in your own Google Drive.
 ---
 
 <p align="center">
@@ -16,17 +16,12 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 &rlm;**בתוקף מתאריך:** 29.09.2026
 **עדכון אחרון:** 07.12.2026
 
-> &rlm;**סטטוס נכון ל-07.12.2026:** ההתחברות עם Google והשמירה ב-Google Drive המתוארות במדיניות זו
-> עדיין אינן פעילות בגרסה המופצת של האפליקציה. עד להפעלתן כל הנתונים נשמרים במכשיר בלבד, ושום
-> נתון שהזנת אינו יוצא ממנו, אלא אם ייצאת או שיתפת אותו בעצמך (סעיף 5). עם הפעלתן נעדכן את תאריך
-> "עדכון אחרון" בעמוד זה.
-
 &rlm;מסמך זה מסביר אילו נתונים האפליקציה **Back2Life** (מזהה חבילה: `com.back2life.app`) מטפלת בהם,
 היכן הם נשמרים, ומה השליטה שיש לך עליהם. האפליקציה פותחה ומתוחזקת על ידי מפתחת פרטית:
 רנה דבש ("אנחנו").
 
-&rlm;**בקצרה:** הנתונים שלך נשמרים במכשיר שלך, ולאחר הפעלת רכיב Google — גם בתיקייה בחשבון
-ה-Google Drive **שלך**. התחברות עם Google תהיה חובה לשימוש באפליקציה, והסנכרון לתיקייה יתחיל
+&rlm;**בקצרה:** הנתונים שלך נשמרים במכשיר שלך וגם בתיקייה בחשבון
+ה-Google Drive **שלך**. התחברות עם Google היא חובה לשימוש באפליקציה, והסנכרון לתיקייה יתחיל
 אוטומטית לאחר ההתחברות. אין לנו שרת: הנתונים שלך לעולם אינם מגיעים אלינו, ואנחנו לא רואים, מוכרים
 או משתפים אותם. אין פרסומות ואין כלי מעקב או אנליטיקה. (על האופן שבו Google Play מציגה זאת — סעיף 5.1.)
 
@@ -66,9 +61,7 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 &rlm;חלק מהנתונים האלה הם **נתוני בריאות** ולכן אנו מתייחסים אליהם כרגישים.
 
 ### &rlm;2.2 פרטי חשבון Google (התחברות נדרשת)
-&rlm;_עדיין לא פעיל — ראו הערת הסטטוס למעלה._
-
-&rlm;ההתחברות עם חשבון Google תהיה **חובה** לשימוש באפליקציה — אי אפשר להשתמש בה בלי להתחבר. בעת
+&rlm;ההתחברות עם חשבון Google היא **חובה** לשימוש באפליקציה — אי אפשר להשתמש בה בלי להתחבר. בעת
 ההתחברות האפליקציה מקבלת מ-Google&rlm;:
 - &rlm;את **השם** שלך;
 - &rlm;את **כתובת האימייל** שלך;
@@ -89,7 +82,7 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
   נמחקות מהמכשיר רק לאחר שאושר שהן נשמרו ב-Google Drive שלך. היסטוריה ישנה יותר נקראת מ-Drive לפי
   הצורך ואינה נשמרת שוב במכשיר. הגיבוי האוטומטי של מערכת Android מושבת עבור האפליקציה במכוון, כך
   שהנתונים לא מועתקים בלי ידיעתך לגיבוי של המכשיר.
-- &rlm;**ב-Google Drive שלך (לאחר ההפעלה):** האפליקציה יוצרת ב"האחסון שלי" בחשבון ה-Drive שלך תיקייה
+- &rlm;**ב-Google Drive שלך:** האפליקציה יוצרת ב"האחסון שלי" בחשבון ה-Drive שלך תיקייה
   גלויה בשם **"Back2Life – סנכרון נתונים"**, ומעלה אליה את הנתונים שלך אוטומטית ברקע. הסנכרון מתחיל
   אוטומטית לאחר ההתחברות, ואי אפשר לכבות אותו. התיקייה היא חלק מהמקום שבו הנתונים
   שלך נשמרים, ולא רק עותק נוסף. היא נמצאת בחשבון שלך ובשליטתך — ניתן לפתוח אותה, לצפות בקבצים
@@ -106,8 +99,6 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 > ההיסטוריה הישנה מ-90 יום.
 
 ## <a id="he-4"></a>&rlm;4. הרשאות Google Drive
-
-&rlm;_עדיין לא פעיל — ראו הערת הסטטוס למעלה._
 
 &rlm;האפליקציה מבקשת רק את ההרשאה המוגבלת `drive.file`, שמאפשרת גישה **רק לקבצים ולתיקיות שהאפליקציה
 עצמה יצרה**. האפליקציה אינה יכולה לראות או לקרוא אף קובץ אחר ב-Google Drive שלך.
@@ -142,7 +133,7 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 
 ### &rlm;5.1 איך זה מוצג בדף האפליקציה ב-Google Play
 &rlm;Google Play מגדירה כל נתון שיוצא מהמכשיר כנתון ש"נאסף", גם כשהוא נשמר רק בחשבון ה-Google Drive
-**שלך** ואף פעם לא מגיע אלינו. לכן, מרגע שההתחברות פעילה, בקטע "אבטחת נתונים" בדף האפליקציה מופיעים
+**שלך** ואף פעם לא מגיע אלינו. לכן בקטע "אבטחת נתונים" בדף האפליקציה מופיעים
 **מידע בריאותי** (כאב ותסמינים), **מידע כושר** (תרגילים וביצועים) ו**תוכן שיצרת** (הערות ומשימות)
 כנתונים שנאספים לצורך פעולת האפליקציה. הם אינם משותפים עם אף צד שלישי, הם מוצפנים בהעברה, וניתן
 למחוק אותם (סעיף 9). השם, כתובת האימייל ומזהה החשבון נשמרים במכשיר בלבד ואינם יוצאים ממנו.
@@ -150,7 +141,7 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 ## <a id="he-6"></a>&rlm;6. תקשורת ברשת
 
 &rlm;האפליקציה פונה לרשת רק לצורך:
-- &rlm;**Google Sign-In ו-Google Drive API** (לאחר ההפעלה) — כל עוד את/ה מחובר/ת, הסנכרון עם התיקייה
+- &rlm;**Google Sign-In ו-Google Drive API** — כל עוד את/ה מחובר/ת, הסנכרון עם התיקייה
   ב-Drive מתבצע אוטומטית ברקע. התקשורת מוצפנת (HTTPS&rlm;); תעבורה לא מוצפנת (HTTP) חסומה באפליקציה.
   כשאין חיבור לרשת, הנתונים נשמרים במכשיר ומועלים כשיש חיבור.
 - &rlm;**Google Fonts** — טעינת הגופנים של הממשק משרתי Google&rlm;. בקשה זו חושפת ל-Google נתונים טכניים
@@ -165,17 +156,20 @@ description: Privacy policy for Back2Life, a personal Android app for tracking r
 
 | &rlm;הרשאה | &rlm;למה |
 | --- | --- |
-| &rlm;גישה לאינטרנט | &rlm;סנכרון עם Google Drive והתחברות עם Google (לאחר ההפעלה), טעינת גופנים |
-| &rlm;הצגת התראות | &rlm;תזכורות שהגדרת |
+| &rlm;גישה לאינטרנט | &rlm;סנכרון עם Google Drive והתחברות עם Google, טעינת גופנים |
+| &rlm;הצגת התראות | &rlm;תזכורות שהגדרת, וההתראה שמוצגת בזמן שטיימר המנוחה או טיימר האינטרוולים רץ |
 | &rlm;תזמון התראות מדויק, הפעלה לאחר אתחול, מניעת שינה | &rlm;כדי שתזכורות יופיעו בזמן, גם אחרי הפעלה מחדש של המכשיר |
-| &rlm;שימוש בפרטי חשבון | &rlm;התחברות עם Google (נדרשת לאחר ההפעלה) |
+| &rlm;שימוש בפרטי חשבון | &rlm;התחברות עם Google (נדרשת) |
+| &rlm;הצגה מעל אפליקציות אחרות | &rlm;בועת טיימר המנוחה הצפה, כשהפעלת אותה. ההרשאה ניתנת בהגדרות המכשיר; בלעדיה הבועה לא מוצגת והאפליקציה עובדת כרגיל |
+| &rlm;שירות בחזית (שימוש מיוחד) | &rlm;כדי שבועת המנוחה וצלילי טיימר האינטרוולים ימשיכו לפעול כשהמסך כבוי או כשאת/ה באפליקציה אחרת. פועל רק בזמן שטיימר רץ |
+| &rlm;רטט | &rlm;רטט קצר עם צלילי הטיימר |
 
 ## <a id="he-9"></a>&rlm;9. שמירת נתונים ומחיקתם
 
 - &rlm;הנתונים במכשיר נשמרים כמתואר בסעיף 3 (90 הימים האחרונים של ההיסטוריה; תרגילים, משימות
   חד־פעמיות והגדרות ללא הגבלת זמן) עד שתמחק/י אותם או תסיר/י את האפליקציה. הנתונים בתיקייה
   ב-Drive נשמרים עד שתמחק/י אותם.
-- &rlm;**מחיקה מתוך האפליקציה (לאחר ההפעלה):** הגדרות ← "מחיקת חשבון" (עם אישור כפול), בטלפון **אחד**:
+- &rlm;**מחיקה מתוך האפליקציה:** הגדרות ← "מחיקת חשבון" (עם אישור כפול), בטלפון **אחד**:
   - &rlm;מוחקת **לצמיתות** את כל קובצי הנתונים של Back2Life ב-Google Drive שלך. הקבצים **אינם** עוברים
     לאשפה של Drive, ולכן אין מה לרוקן אחר כך.
   - &rlm;משאירה את התיקייה "Back2Life – סנכרון נתונים" ואת הקובץ הקטן `account.json` (מזהה אקראי
@@ -233,18 +227,13 @@ Google שלך יכול לפתוח אותם. מומלץ להגן על המכשי�
 **Effective date:** 29.09.2026
 **Last updated:** 07.12.2026
 
-> **Status as of 07.12.2026:** the Google sign-in and Google Drive storage described in this policy
-> are not yet active in the distributed version of the app. Until they are, all data is stored on
-> the device only, and no data you entered leaves it unless you export or share it yourself
-> (section 5). When they are activated, we will update the "Last updated" date on this page.
-
 This policy explains what data the **Back2Life** app (package `com.back2life.app`) handles, where it
 is stored, and the control you have over it. The app is developed and maintained by an individual
 developer, Rene Dvash ("we"). The Hebrew version above and this English version have the
 same meaning.
 
-**In short:** your data is stored on your device and, once the Google component is active, also in
-a folder in **your own** Google Drive. Signing in with Google will be required to use the app, and
+**In short:** your data is stored on your device and also in
+a folder in **your own** Google Drive. Signing in with Google is required to use the app, and
 syncing to that folder will start automatically after you sign in. We run no server: your data never
 reaches us, and we do not see, sell or share it. There are no ads and no tracking or analytics. (For
 how Google Play describes this, see section 5.1.)
@@ -285,9 +274,7 @@ not provide diagnosis, medical advice or telehealth, and does not replace a prof
 Some of this is **health data**, and we treat it as sensitive.
 
 ### 2.2 Google account details (sign-in required)
-_Not active yet — see the status note above._
-
-Signing in with a Google account will be **required** to use the app — it cannot be used without
+Signing in with a Google account is **required** to use the app — it cannot be used without
 signing in. When you sign in, the app receives from Google:
 - your **name**;
 - your **email address**;
@@ -309,7 +296,7 @@ devices. The app contains no third-party advertising, analytics or crash-reporti
   Google Drive. Older history is read from Drive on demand and is not stored on the device again.
   Android's automatic OS backup is deliberately disabled for this app, so your data is not silently
   copied into device backups.
-- **In your Google Drive (once active):** the app creates a visible folder in your own My Drive
+- **In your Google Drive:** the app creates a visible folder in your own My Drive
   named **"Back2Life – סנכרון נתונים"** and automatically uploads your data there in the
   background. Syncing starts automatically after you sign in and cannot be turned off. This folder is part of where your data is stored, not just an extra copy. It
   lives in your account and is under your control — you can open it and view or download its files.
@@ -326,8 +313,6 @@ devices. The app contains no third-party advertising, analytics or crash-reporti
 > your history older than 90 days.
 
 ## <a id="en-4"></a>4. Google Drive permission
-
-_Not active yet — see the status note above._
 
 The app requests only the limited `drive.file` scope, which grants access **only to files and
 folders the app itself created**. The app cannot see or read any other file in your Google Drive.
@@ -366,7 +351,7 @@ Data leaves the app only when you act:
 
 ### 5.1 How this appears on Google Play
 Google Play counts any data that leaves the device as "collected", even when it is stored only in
-**your own** Google Drive and never reaches us. So, once sign-in is active, the Data safety section
+**your own** Google Drive and never reaches us. So the Data safety section
 of the app's store listing lists **health info** (pain and symptoms), **fitness info** (exercises and
 completion) and **user-generated content** (notes and tasks) as collected for app functionality.
 They are not shared with any third party, they are encrypted in transit, and you can delete them
@@ -375,7 +360,7 @@ They are not shared with any third party, they are encrypted in transit, and you
 ## <a id="en-6"></a>6. Network use
 
 The app connects to the network only for:
-- **Google Sign-In and the Google Drive API** (once active) — while you are signed in, syncing with
+- **Google Sign-In and the Google Drive API** — while you are signed in, syncing with
   your Drive folder runs automatically in the background. Traffic is encrypted (HTTPS); unencrypted
   (HTTP) traffic is blocked by the app. Without a connection, data is saved on the device and
   uploaded when a connection is available.
@@ -393,17 +378,20 @@ device settings.
 
 | Permission | Why |
 | --- | --- |
-| Internet | Google Drive sync and Google Sign-In (once active), loading fonts |
-| Post notifications | Reminders you set |
+| Internet | Google Drive sync and Google Sign-In, loading fonts |
+| Post notifications | Reminders you set, and the notification shown while the rest timer or the interval timer runs |
 | Exact alarms, run at startup, wake lock | So reminders fire on time, including after a device restart |
-| Use credentials | Google Sign-In (required once active) |
+| Use credentials | Google Sign-In (required) |
+| Display over other apps | The floating rest-timer bubble, when you turn it on. You grant it in the device settings; without it the bubble is not shown and the app works as usual |
+| Foreground service (special use) | Keeps the rest bubble and the interval timer's sounds running with the screen off or while you use another app. Runs only while a timer runs |
+| Vibrate | A short vibration with the timer sounds |
 
 ## <a id="en-9"></a>9. Retention and deletion
 
 - Data on the device is kept as described in section 3 (the last 90 days of history; exercises,
   one-time tasks and settings without a time limit) until you delete it or uninstall the app. Data
   in your Drive folder is kept until you delete it.
-- **Deletion in the app (once active):** Settings → "מחיקת חשבון" (Delete account, with a double
+- **Deletion in the app:** Settings → "מחיקת חשבון" (Delete account, with a double
   confirmation), on **one** phone:
   - It **permanently** deletes all Back2Life data files in your Google Drive. They do **not** go to
     Drive's trash, so there is nothing to empty afterwards.
