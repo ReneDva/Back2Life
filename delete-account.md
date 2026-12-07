@@ -19,13 +19,7 @@ description: How to delete your Back2Life account and all of its data, on your d
 &rlm;לאפליקציה אין שרת של המפתחת. הנתונים שלך נמצאים רק במכשיר שלך ובתיקייה בחשבון ה-Google Drive
 שלך, ולכן המחיקה מתבצעת על ידך ונכנסת לתוקף מיד.
 
-> &rlm;**סטטוס נכון ל-29.09.2026:** ההתחברות עם Google והשמירה ב-Google Drive עדיין אינן פעילות
-> בגרסה המופצת של האפליקציה. עד להפעלתן כל הנתונים נשמרים במכשיר בלבד, והסרת האפליקציה מוחקת אותם.
-> ההוראות שלהלן מתארות את ההתנהגות המתוכננת לאחר ההפעלה.
-
 ## &rlm;אפשרות א׳: מחיקה מתוך האפליקציה (מומלץ)
-
-&rlm;_זמינה לאחר הפעלת רכיב Google (ראו הערת הסטטוס למעלה)._
 
 1. &rlm;פתח/י את האפליקציה ועבור/י אל **הגדרות**.
 2. &rlm;בחר/י **"מחיקת חשבון"**.
@@ -93,14 +87,7 @@ This page explains how to delete your account and all data of the **Back2Life** 
 The app has no developer server. Your data exists only on your device and in a folder in your own
 Google Drive, so deletion is done by you and takes effect immediately.
 
-> **Status as of 29.09.2026:** the Google sign-in and Google Drive storage are not yet active in the
-> distributed version of the app. Until they are, all data is stored on the device only, and
-> uninstalling the app deletes it. The instructions below describe the planned behavior once they
-> are active.
-
 ## Option A: delete in the app (recommended)
-
-_Available once the Google component is active (see the status note above)._
 
 1. Open the app and go to **Settings**.
 2. Choose **"מחיקת חשבון"** (Delete account).
