@@ -84,12 +84,18 @@ description: How to use Back2Life - tracking rehab exercises, sets, rest, pain a
 
 &rlm;בכפתור **אפשרויות** בוחרים מה לסמן להיום:
 
-- &rlm;**יום מנוחה:** יום או תקופה שבהם לא מתרגלים, למשל בהוראת המטפל. אפשר לקבוע תאריך סיום ולהוסיף הערה.
-- &rlm;**יום קשה:** יום שבו הגוף לא מאפשר תרגול רגיל. אפשר לציין אם יש מקום לקצת תרגול קל.
-- &rlm;**יום אבוד** (יום ללא תרגול): יום שבו לא התאפשר לתרגל בכלל – וזה בסדר גמור.
+- &rlm;**יום מנוחה:** יום או תקופה של תרגול קל בלבד, למשל בהוראת המטפל. לא מפסיקים לתרגל לגמרי, אלא עושים תרגילים קלים, כמו מתיחות. אפשר לקבוע תאריך סיום ולהוסיף הערה.
+- &rlm;**יום קשה:** יום שבו הגוף לא מאפשר תרגול רגיל. אפשר לציין אם יש מקום לקצת תרגול קל, כמו מתיחות או תרגול בבריכה.
+- &rlm;**יום אבוד** (יום ללא תרגול): יום שבו לא התאפשר לתרגל בכלל – וזה בסדר גמור. אחרי יום אבוד האפליקציה מסמנת לבד את היומיים שאחריו כימי מנוחה.
 - &rlm;**יום עמוס:** יום שבו אין זמן לתרגל (למשל אירוע משפחתי). אפשר לסמן כמה ימים ברצף. אפשר גם לקבוע יום קבוע בשבוע, בהגדרות.
 
-&rlm;**מצב התלקחות** (החמרה זמנית): יום אבוד, או שני ימים מסומנים ברצף, מפעילים מצב התלקחות. במצב הזה המכסה היומית יורדת.
+&rlm;**חזרה ליום רגיל:** סימנתם בטעות, או שהרגשתם טוב יותר? בכפתור **אפשרויות** לחצו **החזר ליום רגיל**.
+
+- &rlm;**ביום מנוחה שהוא חלק מתקופה:** היום שבחרתם וכל הימים שאחריו באותה תקופה חוזרים להיות רגילים. הימים שלפניו נשארים ימי מנוחה.
+- &rlm;**ביום אבוד:** יחד איתו יורדים גם יומיים המנוחה שנוספו אחריו לבד, ומצב ההתלקחות שנפתח בגללו.
+- &rlm;**ביום עמוס** יש כפתור **בטל סימון** משלו.
+
+&rlm;**מצב התלקחות** (החמרה זמנית): יום אבוד, או שני ימים קשים ברצף, מפעילים מצב התלקחות. במצב הזה המכסה היומית יורדת.
 &rlm;אפשר להפעיל אותו גם בעצמכם, מהחלון של יום קשה. כדי לסיים את ההתלקחות, לחצו על סמל ה-✕ שעל התג בשורת הסיכום. המכסה הקודמת תחזור.
 
 &rlm;**התאמה אישית:** היכנסו להגדרות (סמל גלגל השיניים) ← **מסך הבית** כדי להסתיר כפתורים, רשימות ושורות שאינכם צריכים.
@@ -227,6 +233,8 @@ description: How to use Back2Life - tracking rehab exercises, sets, rest, pain a
 <p align="center"><img src="assets/guide/history.png" alt="לשונית היסטוריה עם רשימת ימים של שבוע" width="280"><br><sub>שבוע בהיסטוריה: לכל יום סטים, משימות, כאב וזמן ללא סד.</sub></p>
 
 - &rlm;**רשימת הימים:** שבוע בכל פעם. החיצים עוברים בין שבועות, ובורר התאריך קופץ לתאריך מסוים. נגיעה ביום פותחת את הפירוט שלו, ומשם אפשר גם לתקן אותו.
+- &rlm;**סימון ימים שעברו:** בפירוט של יום יש כפתור **אפשרויות**, כמו במסך היום. ממנו אפשר לסמן יום שעבר, או להחזיר אותו ליום רגיל. לפני ההחזרה האפליקציה שואלת.
+- &rlm;**ימים ישנים** (לפני יותר מ-90 יום): הם שמורים רק ב-Drive, ולכן כדי לראות אותם צריך אינטרנט. כדי לתקן יום כזה, לחצו **לערוך את היום הזה**. היום חוזר לטלפון, ואז עורכים אותו כרגיל. גם דוח וייצוא לאקסל שכוללים ימים ישנים צריכים אינטרנט.
 - &rlm;**לוח חודשי:** תצוגה של החודש כולו במבט אחד.
 - &rlm;**מדדי התקדמות וגרפים:** השלמת התרגול, אזורי הגוף שתורגלו, כמות התרגול והזמן ללא סד. לכל גרף בוחרים שבוע, חודש או 3 חודשים.
 - &rlm;**שמירת גרף כתמונה:** כפתור התמונה (תמונה עם חץ הורדה) בתחתית הגרף שומר אותו לאלבום "Back2Life" בגלריה.
@@ -391,16 +399,25 @@ corner opens Settings.
 
 Under **Options** you choose what to mark for today:
 
-- **Rest day:** a day or period with no exercise, for example on your therapist's advice. You can set
-  an end date and add a note.
+- **Rest day:** a day or period of light exercise only, for example on your therapist's advice. You don't
+  stop exercising completely; you do light exercises, such as stretches. You can set an end date and add
+  a note.
 - **Hard day:** a day when your body doesn't allow normal practice. You can note whether there is room
-  for some light exercise.
+  for some light exercise, such as stretches or exercising in a pool.
 - **Lost day** (a day with no practice): a day when practice was not possible at all – and that is
-  perfectly fine.
+  perfectly fine. After a lost day, the app marks the next two days as rest days by itself.
 - **Busy day:** a day with no time to practise (a family event, for example). You can mark several days
   in a row. You can also set a fixed weekday, in Settings.
 
-**Flare mode** (a temporary worsening): a lost day, or two flagged days in a row, starts flare mode. In
+**Back to a normal day:** marked a day by mistake, or feeling better? Under **Options**, tap **Back to a
+normal day** (החזר ליום רגיל).
+
+- **On a rest day that is part of a period:** the day you chose and every later day of that period become
+  normal days again. The days before it stay rest days.
+- **On a lost day:** the two rest days the app added after it, and the flare it started, go away with it.
+- **A busy day** has its own **Clear mark** (בטל סימון) button.
+
+**Flare mode** (a temporary worsening): a lost day, or two hard days in a row, starts flare mode. In
 flare mode the daily quota goes down. You can also start it yourself, from the hard-day window. To end
 the flare, tap the ✕ icon on its badge in the summary line. The previous quota comes back.
 
@@ -584,6 +601,11 @@ therapists.
 
 - **List of days:** one week at a time. The arrows move between weeks, and the date picker jumps to a
   date. Tap a day to see its details, and correct it from there if needed.
+- **Marking past days:** a day's details have an **Options** button, as on the Today screen. Use it to
+  mark a past day, or to turn it back into a normal day. The app asks before turning it back.
+- **Old days** (more than 90 days ago): they are kept only in Drive, so you need internet to see them.
+  To correct one, tap **Edit this day** (לערוך את היום הזה). The day comes back to the phone, and then you
+  edit it as usual. A report or Excel export that includes old days also needs internet.
 - **Monthly board** (לוח חודשי): the whole month at a glance.
 - **Progress measures and charts** (מדדי התקדמות וגרפים): completed practice, body areas worked on,
   amount of practice and time without a splint. Each chart has its own week, month or 3-month range.
