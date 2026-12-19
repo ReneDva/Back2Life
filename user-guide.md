@@ -84,6 +84,8 @@ description: How to use Back2Life - tracking rehab exercises, sets, rest, pain a
 
 &rlm;בכפתור **אפשרויות** בוחרים מה לסמן להיום:
 
+<p align="center"><img src="assets/guide/day-options.png" alt="החלון שנפתח מכפתור אפשרויות, עם יום מנוחה, יום קשה, יום אבוד ויום עמוס" width="280"><br><sub>הבחירות בכפתור אפשרויות.</sub></p>
+
 - &rlm;**יום מנוחה:** יום או תקופה של תרגול קל בלבד, למשל בהוראת המטפל. לא מפסיקים לתרגל לגמרי, אלא עושים תרגילים קלים, כמו מתיחות. אפשר לקבוע תאריך סיום ולהוסיף הערה.
 - &rlm;**יום קשה:** יום שבו הגוף לא מאפשר תרגול רגיל. אפשר לציין אם יש מקום לקצת תרגול קל, כמו מתיחות או תרגול בבריכה.
 - &rlm;**יום אבוד** (יום ללא תרגול): יום שבו לא התאפשר לתרגל בכלל – וזה בסדר גמור. אחרי יום אבוד האפליקציה מסמנת לבד את היומיים שאחריו כימי מנוחה.
@@ -398,6 +400,8 @@ corner opens Settings.
 ### Special days
 
 Under **Options** you choose what to mark for today:
+
+<p align="center"><img src="assets/guide/day-options.png" alt="The window that the Options button opens, with rest day, hard day, lost day and busy day" width="280"><br><sub>The choices under Options.</sub></p>
 
 - **Rest day:** a day or period of light exercise only, for example on your therapist's advice. You don't
   stop exercising completely; you do light exercises, such as stretches. You can set an end date and add
